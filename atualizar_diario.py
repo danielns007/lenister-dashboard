@@ -107,13 +107,14 @@ if __name__ == '__main__':
         'coletar_ads_api.py',
         'coletar_vendas_api.py',
         'coletar_custos_api_v2_reports.py',
-        'coletar_desempenho.py',
+        # coletar_desempenho.py saiu desta rotina em 28/11/2026: a coleta de
+        # desempenho roda fora do GitHub Actions. Nao recolocar sem desligar a outra.
         'coletar_promocoes.py',
     ]
 
     # Scripts Selenium precisam de CHROME_HEADLESS=1 no CI (GitHub Actions) —
     # sem chrome_profile local, dependem de ML_COOKIES_JSON pra autenticar.
-    SCRIPTS_SELENIUM = {'coletar_desempenho.py', 'coletar_promocoes.py'}
+    SCRIPTS_SELENIUM = {'coletar_promocoes.py'}
 
     # coletar_custos_api_v2_reports.py: o endpoint /reports/sales que ele usa
     # foi DESCONTINUADO pela API do Mercado Livre (confirmado ao vivo em
