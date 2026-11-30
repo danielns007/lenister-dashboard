@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-11-28T17:27:27.667918+00:00",
-  "run_date": "2026-11-28",
+  "run_at": "2026-11-30T22:02:11.741813+00:00",
+  "run_date": "2026-11-30",
   "total_produtos": 17,
   "resumo": {
-    "ativa": 13,
+    "ativa": 12,
     "programada": 0,
     "sem_estoque": 0,
-    "sem_promocao": 4
+    "sem_promocao": 5
   },
   "produtos": [
     {
@@ -14,7 +14,7 @@
       "titulo": "Divisor E Extensor Poe 250m Câmera Ip Lenister Lnt-fe13-30",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 165 a R$ 169",
-      "estoque_info": "Depósito: 6 u.",
+      "estoque_info": "Depósito: 4 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -30,7 +30,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -60,7 +60,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -108,7 +108,7 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -168,7 +168,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 0,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -198,7 +198,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 1,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -213,22 +213,10 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
       "estoque_info": "Depósito: 21 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Oferta relâmpago",
-          "vigencia": "28/nov das 12 h às 0 h",
-          "selo": "ATIVA",
-          "desconto": "R$ 22,81",
-          "preco_final": "R$ 155,19 | 5 preços de atacado",
-          "voce_recebe": "R$ 117,30 | Reduzimos R$ 9,09 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -258,7 +246,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -272,11 +260,11 @@
       "titulo": "Sonda Sensor Nível Hidrostática Agua 0-1mca 4-20ma Lenister 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 520",
-      "estoque_info": "Depósito: 3 u.",
+      "estoque_info": "Depósito: 2 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 1,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -290,7 +278,7 @@
       "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
       "tipo_anuncio": "Premium",
       "preco": "R$ 696",
-      "estoque_info": "Depósito: 2 u.",
+      "estoque_info": "Depósito: 1 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -306,7 +294,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -364,41 +352,11 @@
       ]
     },
     {
-      "id": "#6294668236",
-      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 550",
-      "estoque_info": "Depósito: 1 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "12/nov a 12/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 325,93",
-          "preco_final": "R$ 224,07",
-          "voce_recebe": "R$ 174,41 | Reduzimos R$ 2,24 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 1,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
       "id": "#4205584415",
       "titulo": "Fechadura Elétrica Solenoide De Sobrepor Fail Safe 12v Prata",
       "tipo_anuncio": "Premium",
       "preco": "R$ 398,71",
-      "estoque_info": "Depósito: 7 u.",
+      "estoque_info": "Depósito: 5 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -414,7 +372,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 0,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -463,6 +421,36 @@
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 1,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#6294668236",
+      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 550",
+      "estoque_info": "Depósito: 1 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "12/nov a 12/dez",
+          "selo": "ATIVA",
+          "desconto": "R$ 325,93",
+          "preco_final": "R$ 224,07",
+          "voce_recebe": "R$ 174,41 | Reduzimos R$ 2,24 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Deixar de participar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 0,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
