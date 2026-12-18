@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-11-30T22:02:11.741813+00:00",
-  "run_date": "2026-11-30",
-  "total_produtos": 17,
+  "run_at": "2026-12-18T15:38:21.906758+00:00",
+  "run_date": "2026-12-18",
+  "total_produtos": 16,
   "resumo": {
     "ativa": 12,
     "programada": 0,
     "sem_estoque": 0,
-    "sem_promocao": 5
+    "sem_promocao": 4
   },
   "produtos": [
     {
@@ -14,7 +14,7 @@
       "titulo": "Divisor E Extensor Poe 250m Câmera Ip Lenister Lnt-fe13-30",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 165 a R$ 169",
-      "estoque_info": "Depósito: 4 u.",
+      "estoque_info": "Depósito: 1 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -22,15 +22,15 @@
           "titulo_promocao": "Diferentes promoções",
           "vigencia": "Contém datas específicas",
           "selo": "ATIVA",
-          "desconto": "R$ 29,13",
-          "preco_final": "R$ 129,84",
-          "voce_recebe": "R$ 106,04 | Reduzimos R$ 10,03 das suas tarifas por cada venda",
+          "desconto": "R$ 45,07",
+          "preco_final": "R$ 114,75",
+          "voce_recebe": "R$ 94,06 | Reduzimos R$ 9,18 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Deixar de participar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -52,15 +52,15 @@
           "titulo_promocao": "Diferentes promoções",
           "vigencia": "Contém datas específicas",
           "selo": "ATIVA",
-          "desconto": "R$ 97,62",
-          "preco_final": "R$ 198,18",
-          "voce_recebe": "R$ 146,43",
+          "desconto": "R$ 64,56",
+          "preco_final": "R$ 218,16",
+          "voce_recebe": "R$ 173,59 | Reduzimos R$ 13,08 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Deixar de participar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -70,25 +70,13 @@
       ]
     },
     {
-      "id": "#3904989803",
-      "titulo": "Sonda Sensor De Nível Hidrostática 0-4mca 4-20ma Cabo Pvc 5m 24v",
+      "id": "#5482550358",
+      "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
-      "preco": "R$ 550,21",
-      "estoque_info": "Depósito: 14 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Black Friday",
-          "vigencia": "12/nov a 1/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 71,53",
-          "preco_final": "R$ 478,68 | 5 preços de atacado",
-          "voce_recebe": "R$ 389,61",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "preco": "R$ 55,90",
+      "estoque_info": "Depósito: 58 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 1,
       "cupons": [
@@ -104,11 +92,41 @@
       "titulo": "Fonte Chaveada 24v 2,5a 60w P/ Trilho Din 100~240v Mdr-60-24",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 133,48",
-      "estoque_info": "Depósito: 3 u.",
+      "estoque_info": "Depósito: 24 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#3904989803",
+      "titulo": "Sonda Sensor De Nível Hidrostática 0-4mca 4-20ma Cabo Pvc 5m 24v",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 550,21",
+      "estoque_info": "Depósito: 10 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "14/dez a 13/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 69,89",
+          "preco_final": "R$ 480,32 | 5 preços de atacado",
+          "voce_recebe": "R$ 409,55 | Reduzimos R$ 18,52 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Deixar de participar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -130,15 +148,15 @@
           "titulo_promocao": "Diferentes promoções",
           "vigencia": "Contém datas específicas",
           "selo": "ATIVA",
-          "desconto": "R$ 82,60",
-          "preco_final": "R$ 242,40",
-          "voce_recebe": "R$ 180,75",
+          "desconto": "R$ 61,40",
+          "preco_final": "R$ 239,99",
+          "voce_recebe": "R$ 204,35 | Reduzimos R$ 13,61 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Deixar de participar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -152,23 +170,23 @@
       "titulo": "Fonte Chaveada 12v 5.0a 60w P/ Trilho Din 100~240v Mdr-60-12",
       "tipo_anuncio": "Premium",
       "preco": "R$ 218",
-      "estoque_info": "Depósito: 15 u.",
+      "estoque_info": "Depósito: 1 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
           "item_status": "active",
-          "titulo_promocao": "Black Friday",
-          "vigencia": "12/nov a 1/dez",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "14/dez a 13/jan",
           "selo": "ATIVA",
-          "desconto": "R$ 78,48",
-          "preco_final": "R$ 139,52 | 5 preços de atacado",
-          "voce_recebe": "R$ 97,46",
+          "desconto": "R$ 82,67",
+          "preco_final": "R$ 135,33 | 5 preços de atacado",
+          "voce_recebe": "R$ 98,07 | Reduzimos R$ 4,05 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Alterar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 0,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -178,25 +196,91 @@
       ]
     },
     {
-      "id": "#5482550358",
-      "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
+      "id": "#4811412531",
+      "titulo": "Sonda Sensor De Nível Hidrostática 0-2mca 4-20ma Cabo Pvc 4m 24v",
       "tipo_anuncio": "Premium",
-      "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 10 u.",
+      "preco": "R$ 560",
+      "estoque_info": "Depósito: 6 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
           "item_status": "active",
-          "titulo_promocao": "Desconto por porcentagem",
-          "vigencia": "24/nov a 15/dez",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "24/nov a 24/dez",
           "selo": "ATIVA",
-          "desconto": "R$ 6,15",
-          "preco_final": "R$ 49,75 | 5 preços de atacado",
-          "voce_recebe": "R$ 33,39",
+          "desconto": "R$ 54,83",
+          "preco_final": "R$ 505,17",
+          "voce_recebe": "R$ 417,07 | Reduzimos R$ 4,55 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Alterar"
         }
       ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 3,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#4960886183",
+      "titulo": "Sonda Sensor Nível Hidrostática Agua 0-1mca 4-20ma Lenister 24v",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 520",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
+      "promocoes_programadas": [],
+      "total_oportunidades": 2,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#7277760266",
+      "titulo": "Sonda Sensor Nível Hidrostática Agua 0-5mca 4-20ma Lenister 24v",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 580",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Natal",
+          "vigencia": "13 a 24/dez",
+          "selo": "ATIVA",
+          "desconto": "R$ 58",
+          "preco_final": "R$ 522",
+          "voce_recebe": "R$ 428,28",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 2,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#5163909431",
+      "titulo": "Controlador Indicador De Nível Lenister 4-20ma Lnt-t80 220v 220v",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 560",
+      "estoque_info": "Depósito: 1 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 1,
       "cupons": [
@@ -213,166 +297,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
       "estoque_info": "Depósito: 21 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#4811412531",
-      "titulo": "Sonda Sensor De Nível Hidrostática 0-2mca 4-20ma Cabo Pvc 4m 24v",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 560",
-      "estoque_info": "Depósito: 7 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
           "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "24/nov a 24/dez",
+          "titulo_promocao": "Natal",
+          "vigencia": "13 a 24/dez",
           "selo": "ATIVA",
-          "desconto": "R$ 54,83",
-          "preco_final": "R$ 505,17",
-          "voce_recebe": "R$ 417,07 | Reduzimos R$ 4,55 das suas tarifas por cada venda",
+          "desconto": "R$ 21,37",
+          "preco_final": "R$ 156,63 | 5 preços de atacado",
+          "voce_recebe": "R$ 109,39",
           "mlb_especifico": null,
           "botao": "Alterar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#4960886183",
-      "titulo": "Sonda Sensor Nível Hidrostática Agua 0-1mca 4-20ma Lenister 24v",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 520",
-      "estoque_info": "Depósito: 2 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 1,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#5090061779",
-      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 696",
-      "estoque_info": "Depósito: 1 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "24/nov a 1/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 237,01",
-          "preco_final": "R$ 458,99",
-          "voce_recebe": "R$ 384,19 | Reduzimos R$ 31,07 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 2,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#7277760266",
-      "titulo": "Sonda Sensor Nível Hidrostática Agua 0-5mca 4-20ma Lenister 24v",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 580",
-      "estoque_info": "Depósito: 2 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Black Friday",
-          "vigencia": "12/nov a 1/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 54,40",
-          "preco_final": "R$ 525,60",
-          "voce_recebe": "R$ 431,39",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 0,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#5163909431",
-      "titulo": "Controlador Indicador De Nível Lenister 4-20ma Lnt-t80 220v 220v",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 560",
-      "estoque_info": "Depósito: 3 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 1,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#4205584415",
-      "titulo": "Fechadura Elétrica Solenoide De Sobrepor Fail Safe 12v Prata",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 398,71",
-      "estoque_info": "Depósito: 5 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Black Friday",
-          "vigencia": "12/nov a 1/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 49,71",
-          "preco_final": "R$ 349 | 3 preços de atacado",
-          "voce_recebe": "R$ 268,17",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 0,
+      "total_oportunidades": 8,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -386,17 +326,17 @@
       "titulo": "Sirene Audio Visual Estroboscópica Led 5v-12v Alarme 120db Vermelho",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55",
-      "estoque_info": "Depósito: 20 u.",
+      "estoque_info": "Depósito: 18 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
           "item_status": "active",
-          "titulo_promocao": "Black Friday",
-          "vigencia": "12/nov a 1/dez",
+          "titulo_promocao": "Natal",
+          "vigencia": "13 a 24/dez",
           "selo": "ATIVA",
-          "desconto": "R$ 21,71",
-          "preco_final": "R$ 33,29 | 4 preços de atacado",
-          "voce_recebe": "R$ 20,95",
+          "desconto": "R$ 25,30",
+          "preco_final": "R$ 29,70 | 4 preços de atacado",
+          "voce_recebe": "R$ 17,95",
           "mlb_especifico": null,
           "botao": "Alterar"
         }
@@ -416,11 +356,53 @@
       "titulo": "Fechadura Solenoide Lenister 12v Porta De Vidro Temporizada Prata",
       "tipo_anuncio": "Premium",
       "preco": "R$ 415",
-      "estoque_info": "Depósito: 8 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
+      "estoque_info": "Depósito: 6 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "14/dez a 13/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 100,48",
+          "preco_final": "R$ 314,52",
+          "voce_recebe": "R$ 248,46 | Reduzimos R$ 10,29 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 2,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#5090061779",
+      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 696",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "4/dez a 3/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 221,01",
+          "preco_final": "R$ 474,99",
+          "voce_recebe": "R$ 383,46 | Reduzimos R$ 17,22 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -439,18 +421,18 @@
       "promocoes_ativas": [
         {
           "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "12/nov a 12/dez",
+          "titulo_promocao": "Natal",
+          "vigencia": "13 a 24/dez",
           "selo": "ATIVA",
-          "desconto": "R$ 325,93",
-          "preco_final": "R$ 224,07",
-          "voce_recebe": "R$ 174,41 | Reduzimos R$ 2,24 das suas tarifas por cada venda",
+          "desconto": "R$ 275",
+          "preco_final": "R$ 275",
+          "voce_recebe": "R$ 216,23",
           "mlb_especifico": null,
-          "botao": "Deixar de participar"
+          "botao": "Alterar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 0,
+      "total_oportunidades": 1,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
