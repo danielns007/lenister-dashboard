@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-18T15:38:21.906758+00:00",
-  "run_date": "2026-12-18",
+  "run_at": "2026-12-19T14:53:59.624131+00:00",
+  "run_date": "2026-12-19",
   "total_produtos": 16,
   "resumo": {
     "ativa": 12,
@@ -156,7 +156,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -170,7 +170,7 @@
       "titulo": "Fonte Chaveada 12v 5.0a 60w P/ Trilho Din 100~240v Mdr-60-12",
       "tipo_anuncio": "Premium",
       "preco": "R$ 218",
-      "estoque_info": "Depósito: 1 u.",
+      "estoque_info": "Depósito: 42 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -182,7 +182,7 @@
           "preco_final": "R$ 135,33 | 5 preços de atacado",
           "voce_recebe": "R$ 98,07 | Reduzimos R$ 4,05 das suas tarifas por cada venda",
           "mlb_especifico": null,
-          "botao": "Alterar"
+          "botao": "Deixar de participar"
         }
       ],
       "promocoes_programadas": [],
@@ -230,7 +230,7 @@
       "titulo": "Sonda Sensor Nível Hidrostática Agua 0-1mca 4-20ma Lenister 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 520",
-      "estoque_info": "Depósito: 3 u.",
+      "estoque_info": "Depósito: 2 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -265,6 +265,36 @@
       ],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#6294668236",
+      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 550",
+      "estoque_info": "Depósito: 1 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Natal",
+          "vigencia": "13 a 24/dez",
+          "selo": "ATIVA",
+          "desconto": "R$ 275",
+          "preco_final": "R$ 275",
+          "voce_recebe": "R$ 216,23",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 1,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -403,36 +433,6 @@
       ],
       "promocoes_programadas": [],
       "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#6294668236",
-      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 550",
-      "estoque_info": "Depósito: 1 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Natal",
-          "vigencia": "13 a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 275",
-          "preco_final": "R$ 275",
-          "voce_recebe": "R$ 216,23",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 1,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
