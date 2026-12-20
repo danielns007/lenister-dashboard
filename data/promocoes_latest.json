@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-19T14:53:59.624131+00:00",
-  "run_date": "2026-12-19",
+  "run_at": "2026-12-20T15:05:22.991883+00:00",
+  "run_date": "2026-12-20",
   "total_produtos": 16,
   "resumo": {
     "ativa": 12,
@@ -74,7 +74,7 @@
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 58 u.",
+      "estoque_info": "Depósito: 57 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -274,6 +274,36 @@
       ]
     },
     {
+      "id": "#5090061779",
+      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 696",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "4/dez a 3/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 221,01",
+          "preco_final": "R$ 474,99",
+          "voce_recebe": "R$ 383,46 | Reduzimos R$ 17,22 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 3,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
       "id": "#6294668236",
       "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
       "tipo_anuncio": "Premium",
@@ -403,36 +433,6 @@
       ],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#5090061779",
-      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 696",
-      "estoque_info": "Depósito: 3 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "4/dez a 3/jan",
-          "selo": "ATIVA",
-          "desconto": "R$ 221,01",
-          "preco_final": "R$ 474,99",
-          "voce_recebe": "R$ 383,46 | Reduzimos R$ 17,22 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
