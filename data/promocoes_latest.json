@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-20T15:05:22.991883+00:00",
-  "run_date": "2026-12-20",
+  "run_at": "2026-12-21T18:40:59.431283+00:00",
+  "run_date": "2026-12-21",
   "total_produtos": 16,
   "resumo": {
     "ativa": 12,
@@ -30,7 +30,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
+      "total_oportunidades": 6,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -60,7 +60,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -74,11 +74,11 @@
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 57 u.",
+      "estoque_info": "Depósito: 56 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -96,7 +96,7 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -122,11 +122,11 @@
           "preco_final": "R$ 480,32 | 5 preços de atacado",
           "voce_recebe": "R$ 409,55 | Reduzimos R$ 18,52 das suas tarifas por cada venda",
           "mlb_especifico": null,
-          "botao": "Deixar de participar"
+          "botao": "Alterar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -156,7 +156,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -186,7 +186,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -216,7 +216,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -234,7 +234,7 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -264,7 +264,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -294,7 +294,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -324,7 +324,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -338,7 +338,7 @@
       "titulo": "Controlador Indicador De Nível Lenister 4-20ma Lnt-t80 220v 220v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
-      "estoque_info": "Depósito: 1 u.",
+      "estoque_info": "Depósito: 2 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -372,7 +372,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 8,
+      "total_oportunidades": 9,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -386,7 +386,7 @@
       "titulo": "Sirene Audio Visual Estroboscópica Led 5v-12v Alarme 120db Vermelho",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55",
-      "estoque_info": "Depósito: 18 u.",
+      "estoque_info": "Depósito: 17 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -402,7 +402,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -432,7 +432,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
