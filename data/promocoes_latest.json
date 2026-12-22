@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-21T18:40:59.431283+00:00",
-  "run_date": "2026-12-21",
+  "run_at": "2026-12-22T16:31:26.383628+00:00",
+  "run_date": "2026-12-22",
   "total_produtos": 16,
   "resumo": {
     "ativa": 12,
@@ -156,7 +156,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -230,7 +230,7 @@
       "titulo": "Sonda Sensor Nível Hidrostática Agua 0-1mca 4-20ma Lenister 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 520",
-      "estoque_info": "Depósito: 2 u.",
+      "estoque_info": "Depósito: 1 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -338,7 +338,7 @@
       "titulo": "Controlador Indicador De Nível Lenister 4-20ma Lnt-t80 220v 220v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
-      "estoque_info": "Depósito: 2 u.",
+      "estoque_info": "Depósito: 1 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -386,7 +386,7 @@
       "titulo": "Sirene Audio Visual Estroboscópica Led 5v-12v Alarme 120db Vermelho",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55",
-      "estoque_info": "Depósito: 17 u.",
+      "estoque_info": "Depósito: 16 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -432,7 +432,7 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
