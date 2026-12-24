@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-23T16:20:37.852898+00:00",
-  "run_date": "2026-12-23",
+  "run_at": "2026-12-24T16:11:03.926317+00:00",
+  "run_date": "2026-12-24",
   "total_produtos": 16,
   "resumo": {
-    "ativa": 12,
+    "ativa": 7,
     "programada": 0,
     "sem_estoque": 0,
-    "sem_promocao": 4
+    "sem_promocao": 9
   },
   "produtos": [
     {
@@ -74,7 +74,7 @@
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 56 u.",
+      "estoque_info": "Depósito: 55 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -92,7 +92,7 @@
       "titulo": "Fonte Chaveada 24v 2,5a 60w P/ Trilho Din 100~240v Mdr-60-24",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 133,48",
-      "estoque_info": "Depósito: 24 u.",
+      "estoque_info": "Depósito: 25 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -231,22 +231,10 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
       "estoque_info": "Depósito: 6 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "24/nov a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 54,83",
-          "preco_final": "R$ 505,17",
-          "voce_recebe": "R$ 417,07 | Reduzimos R$ 4,55 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -279,20 +267,8 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 580",
       "estoque_info": "Depósito: 3 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Natal",
-          "vigencia": "13 a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 58",
-          "preco_final": "R$ 522",
-          "voce_recebe": "R$ 428,28",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 4,
       "cupons": [
@@ -339,20 +315,8 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 550",
       "estoque_info": "Depósito: 1 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Natal",
-          "vigencia": "13 a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 275",
-          "preco_final": "R$ 275",
-          "voce_recebe": "R$ 216,23",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 4,
       "cupons": [
@@ -387,22 +351,10 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
       "estoque_info": "Depósito: 21 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Natal",
-          "vigencia": "13 a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 21,37",
-          "preco_final": "R$ 156,63 | 5 preços de atacado",
-          "voce_recebe": "R$ 109,39",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 9,
+      "total_oportunidades": 14,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -417,20 +369,8 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 55",
       "estoque_info": "Depósito: 16 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Natal",
-          "vigencia": "13 a 24/dez",
-          "selo": "ATIVA",
-          "desconto": "R$ 25,30",
-          "preco_final": "R$ 29,70 | 4 preços de atacado",
-          "voce_recebe": "R$ 17,95",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 3,
       "cupons": [
