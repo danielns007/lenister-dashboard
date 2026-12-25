@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-24T16:11:03.926317+00:00",
-  "run_date": "2026-12-24",
+  "run_at": "2026-12-25T16:17:27.387026+00:00",
+  "run_date": "2026-12-25",
   "total_produtos": 16,
   "resumo": {
     "ativa": 7,
@@ -150,7 +150,7 @@
           "selo": "ATIVA",
           "desconto": "R$ 61,40",
           "preco_final": "R$ 239,99",
-          "voce_recebe": "R$ 204,35 | Reduzimos R$ 13,61 das suas tarifas por cada venda",
+          "voce_recebe": "Não foi possível adicionar este dado | Reduzimos R$ 13,61 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Deixar de participar"
         }
@@ -234,7 +234,7 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -271,36 +271,6 @@
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 4,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#5090061779",
-      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 696",
-      "estoque_info": "Depósito: 3 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "4/dez a 3/jan",
-          "selo": "ATIVA",
-          "desconto": "R$ 221,01",
-          "preco_final": "R$ 474,99",
-          "voce_recebe": "R$ 383,46 | Reduzimos R$ 17,22 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
-      "promocoes_programadas": [],
-      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -371,6 +341,36 @@
       "estoque_info": "Depósito: 16 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
+      "promocoes_programadas": [],
+      "total_oportunidades": 3,
+      "cupons": [
+        {
+          "label": "Cupom para carrinhos abandonados",
+          "discount": "10% OFF",
+          "status": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "#5090061779",
+      "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 696",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "4/dez a 3/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 221,01",
+          "preco_final": "R$ 474,99",
+          "voce_recebe": "R$ 383,46 | Reduzimos R$ 17,22 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
       "promocoes_programadas": [],
       "total_oportunidades": 3,
       "cupons": [
