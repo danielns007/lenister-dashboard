@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-25T16:17:27.387026+00:00",
-  "run_date": "2026-12-25",
+  "run_at": "2026-12-26T15:33:21.556327+00:00",
+  "run_date": "2026-12-26",
   "total_produtos": 16,
   "resumo": {
     "ativa": 7,
@@ -150,7 +150,7 @@
           "selo": "ATIVA",
           "desconto": "R$ 61,40",
           "preco_final": "R$ 239,99",
-          "voce_recebe": "Não foi possível adicionar este dado | Reduzimos R$ 13,61 das suas tarifas por cada venda",
+          "voce_recebe": "R$ 204,35 | Reduzimos R$ 13,61 das suas tarifas por cada venda",
           "mlb_especifico": null,
           "botao": "Deixar de participar"
         }
@@ -342,7 +342,7 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 2,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
