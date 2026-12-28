@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-27T15:57:48.262056+00:00",
-  "run_date": "2026-12-27",
+  "run_at": "2026-12-28T19:49:42.065649+00:00",
+  "run_date": "2026-12-28",
   "total_produtos": 15,
   "resumo": {
     "ativa": 7,
     "programada": 0,
-    "sem_estoque": 0,
-    "sem_promocao": 8
+    "sem_estoque": 1,
+    "sem_promocao": 7
   },
   "produtos": [
     {
@@ -14,7 +14,7 @@
       "titulo": "Divisor E Extensor Poe 250m Câmera Ip Lenister Lnt-fe13-30",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 165 a R$ 169",
-      "estoque_info": "Depósito: 1 u.",
+      "estoque_info": "Depósito: 238 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -44,7 +44,7 @@
       "titulo": "Central Laço Indutivo 1 Canal 220v Controle Acesso Lenister",
       "tipo_anuncio": "Clássico e Premium",
       "preco": "R$ 295,80 a R$ 305",
-      "estoque_info": "Depósito: 100 u.",
+      "estoque_info": "Depósito: 133 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -74,7 +74,7 @@
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 53 u.",
+      "estoque_info": "Depósito: 52 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -110,7 +110,7 @@
       "titulo": "Sonda Sensor De Nível Hidrostática 0-4mca 4-20ma Cabo Pvc 5m 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 550,21",
-      "estoque_info": "Depósito: 10 u.",
+      "estoque_info": "Depósito: 9 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -140,7 +140,7 @@
       "titulo": "Central Laço Indutivo 1 Canal 12v Controle Acesso Lenister",
       "tipo_anuncio": "Clássico e Premium",
       "preco": "R$ 315 a R$ 325",
-      "estoque_info": "Depósito: 50 u.",
+      "estoque_info": "Depósito: 41 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -170,7 +170,7 @@
       "titulo": "Fonte Chaveada 12v 5.0a 60w P/ Trilho Din 100~240v Mdr-60-12",
       "tipo_anuncio": "Premium",
       "preco": "R$ 218",
-      "estoque_info": "Depósito: 42 u.",
+      "estoque_info": "Depósito: 38 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -200,7 +200,7 @@
       "titulo": "Fechadura Solenoide Lenister 12v Porta De Vidro Temporizada Prata",
       "tipo_anuncio": "Premium",
       "preco": "R$ 415",
-      "estoque_info": "Depósito: 5 u.",
+      "estoque_info": "Depósito: 30 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -230,7 +230,7 @@
       "titulo": "Sonda Sensor De Nível Hidrostática 0-2mca 4-20ma Cabo Pvc 4m 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
-      "estoque_info": "Depósito: 6 u.",
+      "estoque_info": "Depósito: 7 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -266,7 +266,7 @@
       "titulo": "Kit 4 Divisor Extensor Poe 250m Câmera Ip Lenister Hi-at13fl",
       "tipo_anuncio": "Premium",
       "preco": "R$ 696",
-      "estoque_info": "Depósito: 3 u.",
+      "estoque_info": "Depósito: 5 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -296,7 +296,7 @@
       "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
       "tipo_anuncio": "Premium",
       "preco": "R$ 550",
-      "estoque_info": "Depósito: 1 u.",
+      "estoque_info": "Depósito: 2 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -332,7 +332,7 @@
       "titulo": "Divisor Extensor Poe Repetidor Câmeras Ip Giga Lenister",
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
-      "estoque_info": "Depósito: 21 u.",
+      "estoque_info": "Depósito: 27 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -350,8 +350,8 @@
       "titulo": "Sirene Audio Visual Estroboscópica Led 5v-12v Alarme 120db Vermelho",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55",
-      "estoque_info": "Depósito: 16 u.",
-      "categoria": "sem_promocao",
+      "estoque_info": "Depósito: 40 u.",
+      "categoria": "sem_estoque",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
