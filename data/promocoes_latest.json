@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-28T19:49:42.065649+00:00",
-  "run_date": "2026-12-28",
+  "run_at": "2026-12-29T16:58:56.511880+00:00",
+  "run_date": "2026-12-29",
   "total_produtos": 15,
   "resumo": {
-    "ativa": 7,
-    "programada": 0,
+    "ativa": 6,
+    "programada": 3,
     "sem_estoque": 1,
-    "sem_promocao": 7
+    "sem_promocao": 5
   },
   "produtos": [
     {
@@ -45,22 +45,10 @@
       "tipo_anuncio": "Clássico e Premium",
       "preco": "R$ 295,80 a R$ 305",
       "estoque_info": "Depósito: 133 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Diferentes promoções",
-          "vigencia": "Contém datas específicas",
-          "selo": "ATIVA",
-          "desconto": "R$ 64,56",
-          "preco_final": "R$ 218,16",
-          "voce_recebe": "R$ 173,59 | Reduzimos R$ 13,08 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
+      "total_oportunidades": 5,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -74,7 +62,7 @@
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 52 u.",
+      "estoque_info": "Depósito: 51 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
@@ -110,21 +98,9 @@
       "titulo": "Sonda Sensor De Nível Hidrostática 0-4mca 4-20ma Cabo Pvc 5m 24v",
       "tipo_anuncio": "Premium",
       "preco": "R$ 550,21",
-      "estoque_info": "Depósito: 9 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "14/dez a 13/jan",
-          "selo": "ATIVA",
-          "desconto": "R$ 69,89",
-          "preco_final": "R$ 480,32 | 5 preços de atacado",
-          "voce_recebe": "R$ 409,55 | Reduzimos R$ 18,52 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "estoque_info": "Depósito: 5 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 3,
       "cupons": [
@@ -141,22 +117,10 @@
       "tipo_anuncio": "Clássico e Premium",
       "preco": "R$ 315 a R$ 325",
       "estoque_info": "Depósito: 41 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Diferentes promoções",
-          "vigencia": "Contém datas específicas",
-          "selo": "ATIVA",
-          "desconto": "R$ 61,40",
-          "preco_final": "R$ 239,99",
-          "voce_recebe": "R$ 204,35 | Reduzimos R$ 13,61 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 2,
+      "total_oportunidades": 4,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -182,7 +146,7 @@
           "preco_final": "R$ 135,33 | 5 preços de atacado",
           "voce_recebe": "R$ 98,07 | Reduzimos R$ 4,05 das suas tarifas por cada venda",
           "mlb_especifico": null,
-          "botao": "Alterar"
+          "botao": "Deixar de participar"
         }
       ],
       "promocoes_programadas": [],
@@ -231,10 +195,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
       "estoque_info": "Depósito: 7 u.",
-      "categoria": "sem_promocao",
+      "categoria": "programada",
       "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "promocoes_programadas": [
+        {
+          "item_status": "programmed",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "1/jan a 1/fev",
+          "selo": "PROGRAMADA",
+          "desconto": "R$ 71",
+          "preco_final": "R$ 489",
+          "voce_recebe": "R$ 408,70 | Reduzimos R$ 10,17 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -249,10 +225,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 580",
       "estoque_info": "Depósito: 3 u.",
-      "categoria": "sem_promocao",
+      "categoria": "programada",
       "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "promocoes_programadas": [
+        {
+          "item_status": "programmed",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "1/jan a 1/fev",
+          "selo": "PROGRAMADA",
+          "desconto": "R$ 73,66",
+          "preco_final": "R$ 506,34",
+          "voce_recebe": "R$ 425,11 | Reduzimos R$ 10,38 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -297,10 +285,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 550",
       "estoque_info": "Depósito: 2 u.",
-      "categoria": "sem_promocao",
+      "categoria": "programada",
       "promocoes_ativas": [],
-      "promocoes_programadas": [],
-      "total_oportunidades": 4,
+      "promocoes_programadas": [
+        {
+          "item_status": "programmed",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "1/jan a 1/fev",
+          "selo": "PROGRAMADA",
+          "desconto": "R$ 283,25",
+          "preco_final": "R$ 266,75",
+          "voce_recebe": "R$ 225,09 | Reduzimos R$ 16 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Deixar de participar"
+        }
+      ],
+      "total_oportunidades": 3,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -315,10 +315,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
       "estoque_info": "Depósito: 1 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Desconto por porcentagem",
+          "vigencia": "29/dez a 28/jan",
+          "selo": "ATIVA",
+          "desconto": "R$ 28",
+          "preco_final": "R$ 532",
+          "voce_recebe": "R$ 457,52",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
       "promocoes_programadas": [],
-      "total_oportunidades": 1,
+      "total_oportunidades": 0,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
@@ -333,10 +345,22 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
       "estoque_info": "Depósito: 27 u.",
-      "categoria": "sem_promocao",
-      "promocoes_ativas": [],
+      "categoria": "ativa",
+      "promocoes_ativas": [
+        {
+          "item_status": "active",
+          "titulo_promocao": "Oferta relâmpago",
+          "vigencia": "29/dez das 12 h às 0 h",
+          "selo": "ATIVA",
+          "desconto": "R$ 27,41",
+          "preco_final": "R$ 150,59 | 5 preços de atacado",
+          "voce_recebe": "R$ 108,47 | Reduzimos R$ 4,04 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Alterar"
+        }
+      ],
       "promocoes_programadas": [],
-      "total_oportunidades": 14,
+      "total_oportunidades": 13,
       "cupons": [
         {
           "label": "Cupom para carrinhos abandonados",
