@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-29T16:58:56.511880+00:00",
-  "run_date": "2026-12-29",
-  "total_produtos": 15,
+  "run_at": "2027-01-02T16:00:07.049203+00:00",
+  "run_date": "2027-01-02",
+  "total_produtos": 16,
   "resumo": {
     "ativa": 6,
-    "programada": 3,
-    "sem_estoque": 1,
-    "sem_promocao": 5
+    "programada": 0,
+    "sem_estoque": 2,
+    "sem_promocao": 8
   },
   "produtos": [
     {
@@ -14,30 +14,12 @@
       "titulo": "Divisor E Extensor Poe 250m Câmera Ip Lenister Lnt-fe13-30",
       "tipo_anuncio": "Clássico",
       "preco": "R$ 165 a R$ 169",
-      "estoque_info": "Depósito: 238 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Diferentes promoções",
-          "vigencia": "Contém datas específicas",
-          "selo": "ATIVA",
-          "desconto": "R$ 45,07",
-          "preco_final": "R$ 114,75",
-          "voce_recebe": "R$ 94,06 | Reduzimos R$ 9,18 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
+      "estoque_info": "Depósito: 203 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 6,
+      "cupons": []
     },
     {
       "id": "#5923338689872466",
@@ -48,32 +30,20 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 5,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 4,
+      "cupons": []
     },
     {
       "id": "#5482550358",
       "titulo": "Protetor De Cabo Fio Laço De Porta Flexível Blindado Inox Mangueira Blindada 40cm",
       "tipo_anuncio": "Premium",
       "preco": "R$ 55,90",
-      "estoque_info": "Depósito: 51 u.",
+      "estoque_info": "Depósito: 53 u.",
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 1,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     },
     {
       "id": "#6128447010",
@@ -85,13 +55,7 @@
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     },
     {
       "id": "#3904989803",
@@ -102,14 +66,8 @@
       "categoria": "sem_promocao",
       "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 2,
+      "cupons": []
     },
     {
       "id": "#703364279687762",
@@ -121,20 +79,14 @@
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 4,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     },
     {
       "id": "#6128512354",
       "titulo": "Fonte Chaveada 12v 5.0a 60w P/ Trilho Din 100~240v Mdr-60-12",
       "tipo_anuncio": "Premium",
       "preco": "R$ 218",
-      "estoque_info": "Depósito: 38 u.",
+      "estoque_info": "Depósito: 10 u.",
       "categoria": "ativa",
       "promocoes_ativas": [
         {
@@ -146,18 +98,12 @@
           "preco_final": "R$ 135,33 | 5 preços de atacado",
           "voce_recebe": "R$ 98,07 | Reduzimos R$ 4,05 das suas tarifas por cada venda",
           "mlb_especifico": null,
-          "botao": "Deixar de participar"
+          "botao": "Alterar"
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 4,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 3,
+      "cupons": []
     },
     {
       "id": "#6718341398",
@@ -165,29 +111,23 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 415",
       "estoque_info": "Depósito: 30 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "14/dez a 13/jan",
-          "selo": "ATIVA",
-          "desconto": "R$ 100,48",
-          "preco_final": "R$ 314,52",
-          "voce_recebe": "R$ 248,46 | Reduzimos R$ 10,29 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_estoque",
+      "promocoes_ativas": [],
+      "promocoes_programadas": [],
+      "total_oportunidades": 3,
+      "cupons": []
+    },
+    {
+      "id": "#4205584415",
+      "titulo": "Fechadura Elétrica Solenoide De Sobrepor Fail Safe 12v Prata",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 398,71",
+      "estoque_info": "Depósito: 3 u.",
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 1,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     },
     {
       "id": "#4811412531",
@@ -195,14 +135,13 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 560",
       "estoque_info": "Depósito: 7 u.",
-      "categoria": "programada",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [
+      "categoria": "ativa",
+      "promocoes_ativas": [
         {
-          "item_status": "programmed",
+          "item_status": "active",
           "titulo_promocao": "Com redução de tarifas",
           "vigencia": "1/jan a 1/fev",
-          "selo": "PROGRAMADA",
+          "selo": "ATIVA",
           "desconto": "R$ 71",
           "preco_final": "R$ 489",
           "voce_recebe": "R$ 408,70 | Reduzimos R$ 10,17 das suas tarifas por cada venda",
@@ -210,14 +149,9 @@
           "botao": "Alterar"
         }
       ],
+      "promocoes_programadas": [],
       "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     },
     {
       "id": "#7277760266",
@@ -225,29 +159,23 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 580",
       "estoque_info": "Depósito: 3 u.",
-      "categoria": "programada",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [
+      "categoria": "ativa",
+      "promocoes_ativas": [
         {
-          "item_status": "programmed",
+          "item_status": "active",
           "titulo_promocao": "Com redução de tarifas",
           "vigencia": "1/jan a 1/fev",
-          "selo": "PROGRAMADA",
+          "selo": "ATIVA",
           "desconto": "R$ 73,66",
           "preco_final": "R$ 506,34",
           "voce_recebe": "R$ 425,11 | Reduzimos R$ 10,38 das suas tarifas por cada venda",
           "mlb_especifico": null,
-          "botao": "Alterar"
+          "botao": "Deixar de participar"
         }
       ],
-      "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "promocoes_programadas": [],
+      "total_oportunidades": 2,
+      "cupons": []
     },
     {
       "id": "#5090061779",
@@ -270,44 +198,8 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
-    },
-    {
-      "id": "#6294668236",
-      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
-      "tipo_anuncio": "Premium",
-      "preco": "R$ 550",
-      "estoque_info": "Depósito: 2 u.",
-      "categoria": "programada",
-      "promocoes_ativas": [],
-      "promocoes_programadas": [
-        {
-          "item_status": "programmed",
-          "titulo_promocao": "Com redução de tarifas",
-          "vigencia": "1/jan a 1/fev",
-          "selo": "PROGRAMADA",
-          "desconto": "R$ 283,25",
-          "preco_final": "R$ 266,75",
-          "voce_recebe": "R$ 225,09 | Reduzimos R$ 16 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Deixar de participar"
-        }
-      ],
-      "total_oportunidades": 3,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 2,
+      "cupons": []
     },
     {
       "id": "#5163909431",
@@ -330,14 +222,32 @@
         }
       ],
       "promocoes_programadas": [],
-      "total_oportunidades": 0,
-      "cupons": [
+      "total_oportunidades": 1,
+      "cupons": []
+    },
+    {
+      "id": "#6294668236",
+      "titulo": "Sensor Transmissor Pressão Água 10 Bar 4-20ma Alta Precisão 24",
+      "tipo_anuncio": "Premium",
+      "preco": "R$ 550",
+      "estoque_info": "Depósito: 2 u.",
+      "categoria": "ativa",
+      "promocoes_ativas": [
         {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
+          "item_status": "active",
+          "titulo_promocao": "Com redução de tarifas",
+          "vigencia": "1/jan a 1/fev",
+          "selo": "ATIVA",
+          "desconto": "R$ 283,25",
+          "preco_final": "R$ 266,75",
+          "voce_recebe": "R$ 225,09 | Reduzimos R$ 16 das suas tarifas por cada venda",
+          "mlb_especifico": null,
+          "botao": "Deixar de participar"
         }
-      ]
+      ],
+      "promocoes_programadas": [],
+      "total_oportunidades": 1,
+      "cupons": []
     },
     {
       "id": "#6508001372",
@@ -345,29 +255,11 @@
       "tipo_anuncio": "Premium",
       "preco": "R$ 178",
       "estoque_info": "Depósito: 27 u.",
-      "categoria": "ativa",
-      "promocoes_ativas": [
-        {
-          "item_status": "active",
-          "titulo_promocao": "Oferta relâmpago",
-          "vigencia": "29/dez das 12 h às 0 h",
-          "selo": "ATIVA",
-          "desconto": "R$ 27,41",
-          "preco_final": "R$ 150,59 | 5 preços de atacado",
-          "voce_recebe": "R$ 108,47 | Reduzimos R$ 4,04 das suas tarifas por cada venda",
-          "mlb_especifico": null,
-          "botao": "Alterar"
-        }
-      ],
+      "categoria": "sem_promocao",
+      "promocoes_ativas": [],
       "promocoes_programadas": [],
-      "total_oportunidades": 13,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "total_oportunidades": 8,
+      "cupons": []
     },
     {
       "id": "#6168880144",
@@ -379,13 +271,7 @@
       "promocoes_ativas": [],
       "promocoes_programadas": [],
       "total_oportunidades": 2,
-      "cupons": [
-        {
-          "label": "Cupom para carrinhos abandonados",
-          "discount": "10% OFF",
-          "status": "eligible"
-        }
-      ]
+      "cupons": []
     }
   ],
   "fonte": "Selenium, Central de Promocoes do Mercado Livre (vendedores.mercadolivre.com.br/anuncios/lista/promos)"
